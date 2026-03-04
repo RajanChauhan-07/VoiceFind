@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1083499699839",
+    "project_id": "voice-find-cadb3",
+    "storage_bucket": "voice-find-cadb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083499699839:android:a8a610806f114afc05294a",
+        "android_client_info": {
+          "package_name": "com.voicefind.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1083499699839-bmp9677eiaqn7lgr12g2a5sgmg9o3356.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJKyTMJqLpTrJM8EZn7lduV55Tqgclz80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1083499699839-bmp9677eiaqn7lgr12g2a5sgmg9o3356.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
